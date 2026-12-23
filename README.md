@@ -18,6 +18,18 @@ I am interested in applying engineering, data analytics, and computational tools
 | Infrastructure decision analysis | Project portfolio selection, trade-off analysis, and sensitivity testing. |
 | Wastewater treatment design | Process configuration, nutrient removal, and biosolids management. |
 
+## Runnable portfolio demonstrations
+
+These projects are AI-assisted, reproducible demonstrations inspired by my academic and industry interests. They use fictional inputs rather than proprietary or coursework data.
+
+| Repository | Demonstration |
+| --- | --- |
+| [Reservoir operations model](https://github.com/lsdedzo1/reservoir-operations-model) | Water balance, municipal-first versus proportional allocation, and drought sensitivity. |
+| [Infrastructure portfolio optimization](https://github.com/lsdedzo1/infrastructure-portfolio-optimization) | Exact budget-constrained selection and average versus worst-case scenario performance. |
+| [Construction project controls](https://github.com/lsdedzo1/construction-project-controls) | Earned value, cost and schedule variance, performance indices, and estimate at completion. |
+
+Each demonstration includes documented assumptions, example results, and automated tests.
+
 ## Technical skills
 
 | Area | Tools and methods |
