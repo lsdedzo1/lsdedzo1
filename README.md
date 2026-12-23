@@ -1,16 +1,34 @@
-## Hi there 👋
+# Lawrence Senam Dedzo
 
-<!--
-**lsdedzo1/lsdedzo1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Environmental Engineering | Cornell University, Class of 2027**
 
-Here are some ideas to get you started:
+I am interested in applying engineering, data analytics, and computational tools to practical infrastructure and construction challenges. My work spans project controls, environmental systems modeling, and AI-assisted development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+
+- **Pike Construction Services (Summer 2026):** Estimating, scheduling, and construction analytics, with experience in Primavera P6, Bluebeam, Destini, and Power BI.
+- **AWISCO (Summer 2025):** Business operations and data-driven process improvement.
+- **Cornell research:** Hydrothermal processing and treatment of process water, with an emphasis on separation and analytical methods.
+
+## Selected engineering projects
+
+| Project | Focus |
+| --- | --- |
+| Water resources systems | Reservoir simulation, allocation policies, and reliability under uncertain demand. |
+| Infrastructure decision analysis | Project portfolio selection, trade-off analysis, and sensitivity testing. |
+| Wastewater treatment design | Process configuration, nutrient removal, and biosolids management. |
+
+## Technical skills
+
+| Area | Tools and methods |
+| --- | --- |
+| Programming and modeling | Python, pandas, Julia, simulation, optimization |
+| Data and visualization | Excel, Power BI, data analysis, dashboards |
+| Construction and project controls | Primavera P6, Bluebeam, Destini, estimating and scheduling |
+| AI-assisted development | Codex, design specifications, structured project workflows |
+
+## Development resources
+
+- [Awesome DESIGN.md](https://github.com/lsdedzo1/awesome-design-md) — my fork of VoltAgent’s design system reference collection, used as inspiration for original application interfaces.
+
+I use this GitHub to organize technical resources and progressively share reproducible engineering and software projects.
